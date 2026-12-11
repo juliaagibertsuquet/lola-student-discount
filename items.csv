@@ -1,0 +1,11 @@
+name,block,construct,text,scale,shown_to,source
+consent,intro,consent,"This anonymous survey is part of a WU Vienna course project with LOLA. It takes about 4 minutes. You can stop at any time. Do you agree to take part?",yes/no,all,course ethics rules (session 4)
+role,intro,group,"Which describes you best?",professional who owns gear / student / other,all,own
+fair1,after each version,price fairness,"The student price on this listing is fair.",1-7 agree,all,TODO: adapt from a published price-fairness scale and open its DOI
+fair2,after each version,price fairness,"The student price is acceptable to me.",1-7 agree,all,TODO: same scale as fair1
+fair3,after each version,price fairness,"LOLA treats owners fairly with this price.",1-7 agree,all,TODO: same scale as fair1
+trust1,after each version,trust in platform,"I trust LOLA.",1-7 agree,all,TODO: published trust scale
+mc1,after each version,manipulation check,"Did the listing say why there is a student price?",yes / no / don't remember,all,own
+own1,end,behaviour proxy,"Would you offer a student price on your own gear?",1-7 likely,professionals,own
+rent1,end,behaviour proxy,"Would this student price make you rent on LOLA?",1-7 likely,students,own
+debrief,end,debrief,"Thank you. We showed two versions of the same listing; only the reason line differed.",info,all,course ethics rules (session 4)

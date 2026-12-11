@@ -1,0 +1,23 @@
+# PROJECT.md (copy to CLAUDE.md for the agent)
+
+Team Pricing 2, RDMAI WS 2026/27, Section B: Júlia Gibert, Laia Vidal, Anna Puig, Ivan Eckardt, David Melichar, L. Ammerer.
+Client: LOLA, peer-to-peer equipment rental, Vienna.
+
+Question: Do professionals see a student discount on LOLA as fair, and does saying why change that? (direction P5)
+
+Design: online vignette experiment. Everyone rates two versions of one LOLA listing, in random order.
+Version A shows a student price, version B the same price plus one line with the reason. See experiment/design.csv.
+Outcome: perceived fairness, 1-7 (survey/items.csv). Groups: professionals who own gear, students.
+
+Read first: experiment/design.csv, survey/items.csv, R/02_experiment.R, LOG.md.
+
+Rules:
+- Propose a plan before changing files. Wait for our approval.
+- Show evidence for every check: the command and its output.
+- No claim or source we have not opened ourselves.
+- One line in LOG.md per session.
+
+May touch: experiment/, survey/, R/, outputs/.
+Never: deploy or publish the survey, send messages, edit data/raw, collect names or e-mails, put keys in the repository.
+
+Style: English, short sentences, published sources only.
