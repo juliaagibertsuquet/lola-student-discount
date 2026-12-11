@@ -9,7 +9,7 @@ Do professionals see a student discount on LOLA as fair, and does saying why cha
 | PROJECT.md | Context file for the AI agent: who we are, the question, the rules |
 | BRIEF.md | The first brief we gave the agent |
 | LOG.md | One line per work session: what was done, by whom, which check passed |
-| experiment/design.csv | The two versions of the listing (with and without a reason) |
+| experiment/design.csv | The three versions of the listing: no discount, student discount, discount + reason |
 | survey/items.csv | The survey questions |
 | R/02_experiment.R | Simulates answers, analyses them, draws the chart, runs the checks |
 | outputs/ | Simulated answers, cell means and the chart |

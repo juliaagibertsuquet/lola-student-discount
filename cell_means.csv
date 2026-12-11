@@ -1,0 +1,7 @@
+"group","condition","fairness"
+"Professional","no_discount",5.1
+"Student","no_discount",5
+"Professional","discount",3.5
+"Student","discount",5.42
+"Professional","discount_reason",4.65
+"Student","discount_reason",5.6
