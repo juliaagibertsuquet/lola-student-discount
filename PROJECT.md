@@ -1,6 +1,6 @@
 # PROJECT.md (copy to CLAUDE.md for the agent)
 
-Team Pricing 2, RDMAI WS 2026/27, Section B: Júlia Gibert, Laia Vidal, Anna Puig, Ivan Eckardt, David Melichar, L. Ammerer.
+Team Pricing 2, RDMAI WS 2026/27, Section B: Júlia Gibert, Laia Vidal, Anna Puig, Ivan Eckardt, David Melichar, Lukas Ammerer, Nico Wörle.
 Client: LOLA, peer-to-peer equipment rental, Vienna.
 
 Question: Do professionals see a student discount on LOLA as fair, and does saying why change that? (direction P5)
