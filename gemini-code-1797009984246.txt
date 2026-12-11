@@ -1,0 +1,14 @@
+Act as a quantitative marketing research assistant for our WU Vienna course project with LOLA Market (a P2P equipment rental platform).
+
+Research Question: Do professional gear owners and students perceive a student discount as fair, and does transparency ("saying why") shift fairness perceptions?
+
+Please propose a plan first and wait for my approval before creating any files. Once approved, create ONLY:
+1. `PROJECT.md`: Context file describing our study, research question, GDPR rules (anonymous survey, no PII, age in brackets), and strict boundaries (agent may edit `experiment/`, `R/`, and `outputs/` only; never create or commit raw `data/`).
+2. `.gitignore`: Ignore `data/`, `.Renviron`, `.Rhistory`, and `.RData`.
+3. `experiment/design.csv`: A clean 3-row design table for our between-subjects vignette experiment holding the listing constant ("Sony FX3 Cinema Camera Kit, €65/day, Vienna") and varying only the discount treatment:
+   - Cell 1 (control): Standard listing at €65/day, no discount mentioned.
+   - Cell 2 (opaque_discount): "20% Student Discount (€52/day)" with no explanation.
+   - Cell 3 (transparent_discount): "20% Student Discount (€52/day) — Offered on off-peak weekdays to support emerging creators while utilizing idle gear."
+   Include columns: `cell_id`, `condition`, `discount_flag`, `explanation_flag`, `listing_template`, `treatment_copy`, `outcome_question`, and `manipulation_check`.
+4. `R/02_experiment_sim.R`: A reproducible R script (`set.seed(2026)`) that runs a power calculation (`power.t.test` for a 0.6-point difference on a 7-point scale, SD = 1.2, power = 0.80), simulates N = 240 respondents (120 professionals, 120 students across the 3 cells) reflecting our hypothesis (professionals penalize opaque discounts but accept transparent ones; students rate both high), estimates `lm(fairness ~ condition * role)`, and saves a clean ggplot2 chart to `outputs/simulated_fairness_plot.png`.
+5. `LOG.md`: Log this first run with today's date.
