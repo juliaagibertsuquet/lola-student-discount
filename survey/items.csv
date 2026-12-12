@@ -1,0 +1,10 @@
+name,block,construct,text,scale,shown_to,source
+consent,intro,consent,This anonymous survey is part of a WU Vienna course project with LOLA. It takes about 4 minutes. You can stop at any time. Do you agree to take part?,yes/no,all,course ethics rules (session 4)
+role,intro,group,Which describes you best?,professional who owns gear / student / other,all,own
+screenout,intro,screen-out,Thank you. This study is for professionals who own gear and for students. You can close this page now.,info,role = other,own
+fair1,after the listing,price fairness,The pricing on this listing is fair.,1-7 agree,all,"adapted from Priester, Robbert & Roth (2020), A special price just for you: effects of personalized dynamic pricing on consumer fairness perceptions, Journal of Revenue and Pricing Management, DOI 10.1057/s41272-019-00224-3 (who adapted it from Martin et al. 2009)"
+fair2,after the listing,price fairness,The pricing on this listing is reasonable.,1-7 agree,all,same scale as fair1
+fair3,after the listing,price fairness,The pricing on this listing is acceptable.,1-7 agree,all,same scale as fair1
+mc1,after the listing,manipulation check,Did the listing show a student price?,yes / no / don't remember,all,own
+mc2,after the listing,manipulation check,Did the listing say why there is a student price?,yes / no / don't remember,all,own
+debrief,end,debrief,"Thank you. You saw one of three versions of the same listing: without a student price, with one, or with one plus a reason. Which version you saw was chosen at random.",info,all,course ethics rules (session 4)
